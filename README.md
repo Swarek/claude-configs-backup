@@ -1,14 +1,11 @@
-# Claude Configs Backup
+# Configuration Claude - Workflow
 
-Sauvegarde de tous les fichiers `.claude` et `CLAUDE.md` des projets.
+Ce dépôt contient les fichiers de configuration Claude (.claude et CLAUDE.md) de la hiérarchie des répertoires parents pour reconstituer le workflow complet.
 
 ## Structure
 
-- Chaque projet a son propre dossier
-- Les fichiers `.claude/` sont copiés avec leur structure complète
-- Les fichiers `CLAUDE.md` sont à la racine de chaque dossier de projet
+- `Projets/` - Configuration du niveau Projets
+- `Documents/` - Configuration du niveau Documents (si accessible)
+- `user/` - Configuration du niveau utilisateur (si accessible)
 
-## Projets inclus
-
-Tous les projets avec des configurations Claude personnalisées.
-EOF < /dev/null
+Ces configurations sont lues par Claude Code en remontant la hiérarchie des dossiers.
